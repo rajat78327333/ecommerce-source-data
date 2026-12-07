@@ -1,1 +1,6 @@
-
+customer_id,customer_name,email,city,updated_at
+101,Rajat,rajat@gmail.com,Nagpur,2026-12-01T10:00:00
+102,Amit,amit@gmail.com,Pune,2026-12-02T11:30:00
+103,Priya,priya@gmail.com,Mumbai,2026-12-03T09:15:00
+104,Neha,neha@gmail.com,Nashik,2026-12-04T14:20:00
+105,Rohan,rohan@gmail.com,Nagpur,2026-12-05T16:45:00
